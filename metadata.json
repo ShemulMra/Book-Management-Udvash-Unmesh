@@ -1,0 +1,6 @@
+{
+  "name": "Remix: BookFlow - বুক ম্যানেজমেন্ট",
+  "description": "কোচিং সেন্টারের বই বিতরণের তথ্য সংরক্ষণ এবং দৈনিক রিপোর্ট তৈরির স্বয়ংক্রিয় ব্যবস্থা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
